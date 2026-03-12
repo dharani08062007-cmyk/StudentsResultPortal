@@ -1,0 +1,166 @@
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 12mm 10mm !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        box-sizing: border-box !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm;
+        height: 297mm;
+    }
+
+    /* Modern Minimalist Container */
+    .print-fit-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        transform: scale(0.98) !important;
+        transform-origin: top center !important;
+    }
+
+    .motion-container {
+        opacity: 1 !important;
+        transform: none !important;
+        display: block !important;
+        visibility: visible !important;
+    }
+
+    /* Perfect Alignment for Sections */
+    .marksheet-inner {
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Modern Subject Table */
+    table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+        margin-top: 10px !important;
+    }
+
+    th {
+        font-size: 11px !important;
+        color: #64748b !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.1em !important;
+        font-weight: 800 !important;
+        border-bottom: 2px solid #f1f5f9 !important;
+        padding: 12px 15px !important;
+        vertical-align: bottom !important;
+    }
+
+    /* Column-specific Alignment & Widths */
+    th:nth-child(1),
+    td:nth-child(1) {
+        width: 38% !important;
+        text-align: left !important;
+        padding-left: 20px !important;
+    }
+
+    th:nth-child(2),
+    td:nth-child(2),
+    th:nth-child(3),
+    td:nth-child(3),
+    th:nth-child(4),
+    td:nth-child(4) {
+        width: 15% !important;
+        text-align: center !important;
+        padding: 12px 5px !important;
+    }
+
+    th:nth-child(5),
+    td:nth-child(5) {
+        width: 17% !important;
+        text-align: center !important;
+        padding-right: 20px !important;
+    }
+
+    td {
+        padding: 14px 15px !important;
+        font-size: 12px !important;
+        color: #1a202c !important;
+        border-bottom: 1px solid #f8fafc !important;
+        vertical-align: middle !important;
+    }
+
+    tr:last-child td {
+        border-bottom: none !important;
+    }
+
+    /* Aesthetic Elements */
+    .grade-badge-print {
+        padding: 4px 10px !important;
+        border-radius: 6px !important;
+        background: #f8fafc !important;
+        border: 1px solid #e2e8f0 !important;
+        font-weight: 700 !important;
+        display: inline-block !important;
+    }
+
+    /* Student Info Alignment */
+    .student-data-row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        border-top: 1px solid #f1f5f9 !important;
+        border-bottom: 1px solid #f1f5f9 !important;
+    }
+
+    /* Digital Signature & Footer */
+    .sign-box {
+        border-bottom: 1.5px solid #1a202c !important;
+        width: 180px !important;
+    }
+
+    .footer-border {
+        border-top: 1px solid #f1f5f9 !important;
+        margin-top: 20px !important;
+        padding-top: 15px !important;
+    }
+
+    /* Student Photo Specific Fix for Print */
+    .print-student-photo {
+        background-color: #ffffff !important;
+        border: 1px solid #f1f5f9 !important;
+        box-shadow: none !important;
+        opacity: 1 !important;
+    }
+
+    .print-student-photo img {
+        opacity: 1 !important;
+        visibility: visible !important;
+        display: block !important;
+    }
+
+    /* QR Code Specific Fix for Print */
+    .print-qr-container {
+        position: relative !important;
+        background-color: transparent !important;
+        border: 1px solid #e2e8f0 !important;
+        z-index: 50 !important;
+    }
+
+    .print-qr-code {
+        position: relative !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        display: block !important;
+        mix-blend-mode: normal !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        filter: none !important;
+    }
+}
